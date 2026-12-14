@@ -39,6 +39,6 @@ Produtos em produção (código privado, cases em [crisley.com.br](https://crisl
 ### Contribuições
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/crisleyhguimaraes/crisleyhguimaraes/output/github-snake-dark.svg">
-  <img src="https://raw.githubusercontent.com/crisleyhguimaraes/crisleyhguimaraes/output/github-snake.svg" alt="Gráfico de contribuições sendo comido por uma cobra">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/crisleyhguimaraes/crisleyhguimaraes/output/profile-night-green.svg">
+  <img src="https://raw.githubusercontent.com/crisleyhguimaraes/crisleyhguimaraes/output/profile-green-animate.svg" alt="Calendário de contribuições em 3D: cada prédio é um dia, mais alto significa mais contribuições">
 </picture>

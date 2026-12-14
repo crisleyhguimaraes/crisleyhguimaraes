@@ -39,6 +39,6 @@ Produtos em produção (código privado, cases em [crisley.com.br](https://crisl
 ### Contribuições
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/crisleyhguimaraes/crisleyhguimaraes/output/profile-night-green.svg">
-  <img src="https://raw.githubusercontent.com/crisleyhguimaraes/crisleyhguimaraes/output/profile-green-animate.svg" alt="Calendário de contribuições em 3D: cada prédio é um dia, mais alto significa mais contribuições">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/crisleyhguimaraes/crisleyhguimaraes/output/pacman-contribution-graph-dark.svg">
+  <img src="https://raw.githubusercontent.com/crisleyhguimaraes/crisleyhguimaraes/output/pacman-contribution-graph.svg" alt="Pac-Man comendo o gráfico de contribuições">
 </picture>
